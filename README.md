@@ -1,8 +1,10 @@
 - 👋 Hi, I’m @OzzyBoiii
 - 👀 I’m interested in learning and doing
-- 🌱 I’m currently learning web development
-- 💞️ currently not looking for collaborations
-- 📫 How to reach me (soon)
+- 🌱 I’m a web dev noob
+- 💞️ currently looking for collaborations
+- 📫 How to reach me (Discord: ozzymann)
+
+67
 
 <!---
 OzzyBoiii/OzzyBoiii is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
